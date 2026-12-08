@@ -169,7 +169,8 @@
   .trust p{margin:0;font-size:.92rem;color:var(--ink-2)}
 
   /* Drop of the day */
-  .drop-card{background:var(--charcoal);color:#eef1e8;border-radius:18px;padding:26px;display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}
+  .drop-card{background:var(--charcoal);color:#eef1e8;border-radius:18px;padding:26px;display:grid;grid-template-columns:180px 1fr auto;gap:22px;align-items:center}
+  .drop-img{width:180px;height:180px;object-fit:cover;border-radius:12px;background:#232823}
   .drop-card h3{margin:0 0 8px;font-size:1.3rem;letter-spacing:-.02em;color:#fff}
   .drop-card p{margin:0;color:#c3cabe;max-width:44em}
   .drop-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
@@ -197,6 +198,7 @@
 
   @media (max-width:860px){
     .drop-card{grid-template-columns:1fr}
+    .drop-img{width:100%;height:auto;max-height:240px}
     .drop-price{text-align:left}
     .duo,.board{grid-template-columns:1fr}
   }
@@ -285,6 +287,7 @@
       <p class="mono-label">Drop of the day · Checked Mon 7 Dec 2026</p>
       <h2 id="drop-h" style="margin-bottom:18px">Today’s best verified drop</h2>
       <div class="drop-card">
+        <img class="drop-img" src="img/dualsense.jpg" alt="DualSense Wireless Controller in white" loading="lazy">
         <div>
           <h3>DualSense Wireless Controller — PlayStation 5</h3>
           <p>£44.99 at PlayStation Direct with free delivery — the cheapest delivered price we found today. The same controller was £70.98 delivered at SCAN, so judge this one on the delivered price: it’s £25.99 less, and it passed the add-to-basket check when we verified it.</p>
@@ -322,6 +325,7 @@
       <p class="mono-label">Also verified · Mon 7 Dec 2026</p>
       <h2 id="more-drops-h" style="margin-bottom:18px">More verified drops</h2>
       <div class="drop-card">
+        <img class="drop-img" src="img/pulse-explore.jpg" alt="PULSE Explore wireless earbuds" loading="lazy">
         <div>
           <h3>PULSE Explore Wireless Earbuds — PlayStation 5</h3>
           <p>£124.99 at PlayStation Direct with free delivery — £30 under the £154.99 RRP, and Argos lists the same earbuds at £154.99. Verified in stock with a working add-to-basket today.</p>
@@ -346,6 +350,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/psvr2.jpg" alt="PlayStation VR2 headset" loading="lazy">
         <div>
           <h3>PlayStation VR2 — PlayStation 5</h3>
           <p>£309.99 at PlayStation Direct with free delivery — £90 under the £399.99 RRP. Argos lists it at £399.99 and is out of stock. Verified in stock with a working add-to-basket today.</p>
@@ -370,6 +375,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/ghost-yotei-ce.jpg" alt="Ghost of Yotei Collector's Edition" loading="lazy">
         <div>
           <h3>Ghost of Yotei Collector's Edition — PlayStation 5</h3>
           <p>£114.99 at PlayStation Direct with free delivery — £90 under the £204.99 RRP, a 43% saving. Verified in stock with a working add-to-basket today.</p>
@@ -394,6 +400,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/wolverine.jpg" alt="Marvel's Wolverine PS5 game artwork" loading="lazy">
         <div>
           <h3>Marvel's Wolverine — PlayStation 5</h3>
           <p>£49.99 at PlayStation Direct with free delivery — £20 under the £69.99 RRP, and cheaper than GAME (£64.99) and Smyths (£59.99). Verified in stock with a working add-to-basket today.</p>
@@ -418,6 +425,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/switch2-pro.jpg" alt="Nintendo Switch 2 Pro Controller" loading="lazy">
         <div>
           <h3>Nintendo Switch 2 Pro Controller</h3>
           <p>£64.99 at Smyths with free delivery — £10 under the £74.99 RRP, and cheaper delivered than GAME (£67.99) and Argos (£69.90). Verified in stock with a working add-to-basket today. This is the standard Pro Controller, not the Zelda 40th edition we're still hunting.</p>
@@ -442,6 +450,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/pokemon-za.jpg" alt="Pokémon Legends: Z-A game box art" loading="lazy">
         <div>
           <h3>Pokémon Legends: Z-A — Nintendo Switch 2</h3>
           <p>£39.99 at Smyths with free delivery — £20 under the £59.99 RRP, and cheaper than The Game Collection (£42.95). Verified in stock with a working add-to-basket today.</p>
@@ -466,6 +475,7 @@
         </div>
       </div>
 <div class="drop-card">
+        <img class="drop-img" src="img/mafia.jpg" alt="Mafia: The Old Country PS5 game box art" loading="lazy">
         <div>
           <h3>Mafia: The Old Country — PlayStation 5</h3>
           <p>£19.99 at Smyths (£22.98 delivered) — less than half the £44.99 RRP, and still the cheapest buyable copy: The Game Collection wants £23.95. Verified in stock with a working add-to-basket.</p>
@@ -490,6 +500,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/switch2-console.jpg" alt="Nintendo Switch 2 console" loading="lazy">
         <div>
           <h3>Nintendo Switch 2 Console</h3>
           <p>£389.99 at Smyths with free delivery — £30 under the £419.99 RRP and cheaper than the Nintendo Store (£419.99). Verified in stock with a working add-to-basket.</p>
@@ -514,6 +525,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/donkey-kong.jpg" alt="Donkey Kong Bananza game box art" loading="lazy">
         <div>
           <h3>Donkey Kong Bananza — Nintendo Switch 2</h3>
           <p>£49.99 at Smyths with free delivery — £17 under the £66.99 RRP. Verified in stock with a working add-to-basket.</p>
@@ -538,6 +550,7 @@
         </div>
       </div>
       <div class="drop-card">
+        <img class="drop-img" src="img/wwe-2k26.jpg" alt="WWE 2K26 PS5 game box art" loading="lazy">
         <div>
           <h3>WWE 2K26 — PlayStation 5</h3>
           <p>£29.99 at Smyths with free delivery — half the £59.99 RRP, and cheaper than GAME (£35.00). Verified in stock with a working add-to-basket.</p>
